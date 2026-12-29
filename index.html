@@ -122,10 +122,13 @@
             margin-bottom: 40px;
         }
 
-        .image-block {
-            flex: 1;
-            aspect-ratio: 16 / 9;
-        }
+            .image-block {
+         flex: 1;
+         min-width: 0;
+         width: 100%;
+         aspect-ratio: 16 / 9;
+     }
+
 
         .play-btn {
             font-family: 'Ropa Sans', sans-serif;
@@ -298,16 +301,14 @@
 
     <main class="main-container">
         
-        <div class="media-placeholder video-block">
-            ВИДЕО ИГРЫ
-        </div>
+                <img src="screen2.png" alt="Скриншот 2" class="media-placeholder video-block" style="object-fit: cover;">
 
         <div class="images-row">
-            <div class="media-placeholder image-block">изображение</div>
-            <div class="media-placeholder image-block">изображение</div>
+            <img src="screen1.png" alt="Скриншот 1" class="media-placeholder image-block" style="object-fit: cover;">
+            <img src="screen3.png" alt="Скриншот 3" class="media-placeholder image-block" style="object-fit: cover;">
         </div>
 
-        <a href="#" class="play-btn">Play</a>
+ <a href="game/index.html" class="play-btn">Play</a>
 
         <p class="comments-intro">
             Надеемся, вам понравилась наша игра и вы узнали для себя много нового!<br>
